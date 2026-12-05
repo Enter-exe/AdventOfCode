@@ -44,8 +44,11 @@ int main(){
     }
     std::vector<std::string> list;
     std::string line;
+    std::string full = "";
     while(getline(file,line)){
         list.push_back(line);
+        full+=line;
     }
     part1(list);
+    std::cout<<leastInputs(full)<<std::endl;
 }
